@@ -3,6 +3,10 @@
 import Foundation
 import IOKit
 
+#if MC_SWIFT_PACKAGE
+import CPrivate
+#endif
+
 let ARM64_DDC_7BIT_ADDRESS: UInt8 = 0x37 // This works with DisplayPort devices
 let ARM64_DDC_DATA_ADDRESS: UInt8 = 0x51
 

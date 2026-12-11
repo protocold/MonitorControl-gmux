@@ -2,6 +2,10 @@
 
 import Cocoa
 import IOKit
+
+#if MC_SWIFT_PACKAGE
+import CPrivate
+#endif
 import os.log
 
 class OtherDisplay: Display {

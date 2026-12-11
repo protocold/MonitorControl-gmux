@@ -24,6 +24,14 @@ Use menubar extra sliders or the keyboard, including native Apple keys!</p>
 
 <hr>
 
+> [!IMPORTANT]
+> This is the gmux-backlight adaptation for pre-retina dual-GPU MacBook Pros
+> running macOS Tahoe through OCLP. It is not stock MonitorControl. See
+> [GMUX.md](GMUX.md) for the validated hardware requirements, build
+> instructions, backend details, and caveats. The companion kernel extension
+> is at <https://github.com/protocold/TahoeGmuxBrightness>.
+
+
 > [!WARNING]
 > MonitorControl v4.2.0 [may crash](https://github.com/MonitorControl/MonitorControl/issues/1663) on certain configurations running macOS 15 Sequoia. Additionally, this version will not automatically update to the [latest app version](https://github.com/MonitorControl/MonitorControl/releases). To resolve the issue and ensure future updates, please upgrade manually.
 

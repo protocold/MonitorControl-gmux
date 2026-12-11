@@ -162,7 +162,8 @@ class MediaKeyTapManager: MediaKeyTapDelegate {
     if app.sleepID != 0 || app.reconfigureID != 0 {
       disengageBrightness = true
     }
-    if disengageBrightness, !prefs.bool(forKey: PrefKey.useFineScaleBrightness.rawValue) {
+    let gmuxControlsBuiltInDisplay = DisplayManager.shared.getBuiltInDisplay() is AppleDisplay && GmuxBacklight.shared.isServiceAvailable()
+    if disengageBrightness, !prefs.bool(forKey: PrefKey.useFineScaleBrightness.rawValue), !gmuxControlsBuiltInDisplay {
       let keysToDelete: [MediaKey] = [.brightnessUp, .brightnessDown]
       keys.removeAll { keysToDelete.contains($0) }
     }

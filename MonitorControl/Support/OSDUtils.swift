@@ -2,6 +2,10 @@
 
 import Cocoa
 
+#if MC_SWIFT_PACKAGE
+import CPrivate
+#endif
+
 class OSDUtils: NSObject {
   enum OSDImage: Int64 {
     case brightness = 1

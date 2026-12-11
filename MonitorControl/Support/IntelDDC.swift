@@ -3,6 +3,10 @@
 
 import Foundation
 import IOKit.i2c
+
+#if MC_SWIFT_PACKAGE
+import CPrivate
+#endif
 import os.log
 
 public class IntelDDC {

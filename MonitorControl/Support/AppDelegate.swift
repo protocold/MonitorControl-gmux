@@ -57,7 +57,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     if !prefs.bool(forKey: PrefKey.appAlreadyLaunched.rawValue) {
       self.showOnboardingWindow()
     } else {
-      self.checkPermissions()
+      self.checkPermissions(firstAsk: true)
     }
     self.setPrefsBuildNumber()
     self.setDefaultPrefs()

@@ -4,6 +4,10 @@ import Cocoa
 import CoreGraphics
 import os.log
 
+#if MC_SWIFT_PACKAGE
+import CPrivate
+#endif
+
 class DisplayManager {
   public static let shared = DisplayManager()
 
